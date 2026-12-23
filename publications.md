@@ -96,6 +96,10 @@ permalink: /publications/
 
 <div class="research-area" markdown="1">
 
+- Cai, H., Iyer, R., **Hernandez-Betancur, J.**, Ou, L., Sykora, T., Kelly, J., & Wang, M. (2026). *Stage-resolved resource utilization efficiency of four critical minerals in lithium-ion battery supply chains with R&D GREET 2026*. Argonne National Laboratory. [https://greet.anl.gov/site/publication.html?k=rue_critical_minerals_2026](https://greet.anl.gov/site/publication.html?k=rue_critical_minerals_2026)
+
+- Wang, M., Cai, H., Ou, L., Lu, Z., **Hernandez-Betancur, J.**, Benavides, P., Benvenutti, L., Gracida-Alvarez, U., Iyer, R., Kelly, J., Kim, T., Kolodziej, C., Kwon, H., Lee, U., Leonhardt, B., Liu, X., Martinez, S., Masum, F., Ng, C., Pandey, R., Shen, K., Tripathi, S., Vyawahare, P., & Zhang, J. (2026). *Summary of expansions and updates in R&D GREET® 2026*. Argonne National Laboratory. [https://greet.anl.gov/site/publication.html?k=greet-2026-summary](https://greet.anl.gov/site/publication.html?k=greet-2026-summary)
+
 - **Hernandez-Betancur, J. D.** (2026). *EcoFate: An artificial intelligence agent for screening-level chemical exposure assessment of communities and workers with deterministic calculations and traceable evidence*. Zenodo. [https://doi.org/10.5281/zenodo.24382158](https://doi.org/10.5281/zenodo.24382158)
 
 - Wang, M., Cai, H., Ou, L., Benvenutti, L., Elgowainy, A., Englander, J., Masum, F., Gan, Y., **Hernandez, J.**, Kim, T., Kelly, J. C., Kwon, H., Leonhardt, B., Liu, X., Lu, Z., Martinez, S., Sykora, T., & Vyawahare, P. (2026). *R&D Greenhouse gases, Regulated Emissions, and Energy use in Technologies Model ® (2025 Rev.1 Excel)* [Computer software]. U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy (EERE). [https://doi.org/10.11578/GREET-Excel-2025Rev1/dc.20260610.1](https://doi.org/10.11578/GREET-Excel-2025Rev1/dc.20260610.1)
